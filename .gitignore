@@ -5,3 +5,5 @@ node_modules
 .DS_Store
 ClaudeProposal-Bootstrap
 GitHub
+# Build output
+dist
