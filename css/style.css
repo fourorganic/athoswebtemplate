@@ -1177,3 +1177,24 @@ body.product-page {
     max-height: 320px;
   }
 }
+.watermark {
+  position: fixed;
+  top: 0.5rem;
+  right: 0.5rem;
+  z-index: 2147483647;
+  margin: 0;
+  font: 10px/1.2 monospace;
+  text-align: right;
+  white-space: pre-line;
+  color: silver;
+  opacity: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+html.dev-watermark .watermark {
+  opacity: 1;
+  padding: 0.25rem 0.4rem;
+  background: rgba(0, 0, 0, 0.7);
+  outline: 1px dashed silver;
+}
