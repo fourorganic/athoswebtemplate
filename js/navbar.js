@@ -73,7 +73,6 @@
     '">Ver todos los productos</a></li>' +
     '</ul>' +
     '</li>' +
-    '<li class="nav-item"><a class="nav-link" href="https://www.arckia.com" target="_blank" rel="noopener">Nutracéuticos</a></li>' +
     '<li class="nav-item"><a class="nav-link" href="' +
     contacto +
     '">Contacto</a></li>' +
