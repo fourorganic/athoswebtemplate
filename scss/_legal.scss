@@ -1,0 +1,46 @@
+// Legal pages: privacidad.html, terminos.html
+.legal-content {
+  max-width: 72ch;
+  margin-inline: auto;
+  line-height: 1.7;
+
+  h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  p,
+  li {
+    color: #4a5d6e;
+  }
+
+  ul {
+    padding-left: 1.25rem;
+  }
+
+  a {
+    color: #31a8e1;
+  }
+}
+
+.legal-updated {
+  color: #6e8092;
+  font-size: 0.9rem;
+}
+
+.footer-legal {
+  display: flex;
+  gap: 1rem;
+
+  a {
+    color: var(--muted);
+    text-decoration: none;
+
+    &:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+  }
+}

@@ -11,7 +11,7 @@ mkdir -p dist/css dist/js
 npx sass --no-source-map --style=compressed scss/style.scss dist/css/style.css
 
 # Pages
-cp index.html productos.html dist/
+cp index.html productos.html privacidad.html terminos.html dist/
 cp -R productos dist/
 
 # Scripts and vendor files (source maps left out)

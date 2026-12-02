@@ -16,6 +16,7 @@
       : 'index.html#cta-final';
   var productos = isProductPage ? '../productos.html' : 'productos.html';
   var prod = isProductPage ? '' : 'productos/';
+  var root = isProductPage ? '../' : '';
   var logo = isProductPage
     ? '../assets/logo/4midable-logo-white.png'
     : 'assets/logo/4midable-logo-white.png';
@@ -77,6 +78,14 @@
     '<hr class="footer-divider">' +
     '<div class="d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2">' +
     '<p class="mb-0 footer-copy">&copy; <span id="year"></span> Fourmidable. Todos los derechos reservados.</p>' +
+    '<p class="mb-0 footer-copy footer-legal">' +
+    '<a href="' +
+    root +
+    'privacidad.html">Política de Privacidad</a>' +
+    '<a href="' +
+    root +
+    'terminos.html">Términos y Condiciones</a>' +
+    '</p>' +
     '<p class="mb-0 footer-copy">Hecho con ingredientes orgánicos.</p>' +
     '</div>' +
     '</div>';
