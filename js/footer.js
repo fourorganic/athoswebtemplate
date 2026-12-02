@@ -30,7 +30,7 @@
     '"><img src="' +
     logo +
     '" alt="Fourmidable" class="footer-logo"></a>' +
-    '<p class="footer-tagline mb-3">Cuidado orgánico. Máximo 4 ingredientes.<br>Sin ultraprocesados.</p>' +
+    '<p class="footer-tagline mb-3">Cuidado orgánico. Máximo 4 ingredientes.<br>Sin excipientes.</p>' +
     '<div class="d-flex gap-3 footer-social">' +
     '<a href="https://wa.me/573158927862" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>' +
     '<a href="https://instagram.com/fourmidable.co" target="_blank" rel="noopener" aria-label="Instagram"><i class="bi bi-instagram"></i></a>' +
